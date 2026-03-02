@@ -7,4 +7,8 @@ data class GameSettings(val maxSumValue: Int,
                         val minCountOfRightAnswers: Int,
                         val minPercentOfRightAnswers: Int,
                         val gameTimeInSeconds: Int
-): Parcelable
+): Parcelable{
+
+    val minPercentOfRightAnswersString: String
+        get() = minPercentOfRightAnswers.toString()
+}
